@@ -1,0 +1,10 @@
+.env
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+
+# Built locally by `python -m epl setup`. The match data belongs to its providers.
+/data/
+/models/
+/assets/logos/
