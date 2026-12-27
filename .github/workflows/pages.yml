@@ -1,9 +1,7 @@
-# Publishes web/ as a public demo. First choose "GitHub Actions" under Settings > Pages > Source.
+# Publishes web/ as a public demo. First choose "GitHub Actions" under Settings > Pages > Source,
+# then run this workflow by hand from the Actions tab.
 name: Demo site
 on:
-  push:
-    branches: [main]
-    paths: ["web/**"]
   workflow_dispatch:
 permissions:
   contents: read

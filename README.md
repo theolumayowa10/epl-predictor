@@ -35,7 +35,7 @@ Match data is not stored in this repository because it belongs to its providers.
 
 `web/` holds a lighter version that runs entirely in the browser, with the same Poisson model written in JavaScript. `python -m epl web` updates its data file, and `tests/test_web.py` checks that both versions give identical numbers for all 380 pairings (needs Node.js). To try it locally: `python -m http.server --directory web`.
 
-To put it online with GitHub Pages, choose **GitHub Actions** under Settings > Pages > Source, then run the "Demo site" workflow. To update that demo, run `python -m epl refresh`, `python -m epl upcoming` and `python -m epl web --public`, then commit `web/data.json`.
+To put it online with GitHub Pages, choose **GitHub Actions** under Settings > Pages > Source, then run the "Demo site" workflow. To update that demo, run `python -m epl refresh`, `python -m epl upcoming` and `python -m epl web --public`, commit `web/data.json` and run the workflow again.
 
 ### Live forecasts
 
